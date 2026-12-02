@@ -26,3 +26,4 @@ Today is the User's local date; time entries are dated at the Work Order's Locat
 
 - Opening a Work Order: follow the `open-work-order` skill.
 - Logging time or starting a timer on a Work Item: follow the `log-time` skill.
+- Signed in as an aircraft owner, with no shop: follow the `owner` skill.
