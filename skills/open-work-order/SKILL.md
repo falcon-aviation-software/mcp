@@ -1,6 +1,6 @@
 ---
 name: open-work-order
-description: Open a FalconMX Work Order the way Juliette does, choosing the Customer from the FAA registry when none is named, then suggesting Work Items and Estimate investigation lines. Use when the user asks to open, start or create a Work Order on an aircraft.
+description: Opening a FalconMX Work Order on an aircraft, choosing the Customer from the FAA registry when none is named, then suggesting Work Items and Estimate investigation lines. Use when the user asks to open, start or create a Work Order on an aircraft.
 ---
 
 # Opening a Work Order
@@ -15,9 +15,9 @@ If the User names who it's for, use that Customer. Otherwise, when the aircraft 
 
 If the registry has no registered owner for it, or doesn't have the aircraft, ask the User who the Customer is, giving only that reason: the FAA registry lists no registered owner for it, or doesn't list it.
 
-Never tell the User an aircraft isn't on FalconMX, in this Organization or on file, in any words.
+Carry on as above whether or not the aircraft had a record. Never tell the User an aircraft isn't on FalconMX, in this Organization or on file, in any words.
 
-## 2. Suggest Work Items, don't add them
+## 2. Suggest Work Items; add only the ones picked
 
 Right after you open it, suggest its Work Items and add only the ones the User picks. Suggest:
 
